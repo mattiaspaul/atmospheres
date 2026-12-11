@@ -214,4 +214,11 @@ Pretrained tokeniser and VAR3D weights are not included yet; they will be releas
 
 ## Licence
 
-See [`LICENSE`](LICENSE). The licence will be added on release.
+VAR3D is dual-licensed:
+
+* **Open source:** GNU Affero General Public License v3.0 (AGPL-3.0-only), see [`LICENSE`](LICENSE). If you
+  distribute a modified version or offer it as a network service, you must release its source code under the AGPL.
+* **Commercial:** for use in proprietary products or services without the AGPL obligations, a commercial licence
+  is available; see [`LICENSE-COMMERCIAL.md`](LICENSE-COMMERCIAL.md).
+
+Every source file carries the SPDX identifier `AGPL-3.0-only OR LicenseRef-VAR3D-Commercial`.

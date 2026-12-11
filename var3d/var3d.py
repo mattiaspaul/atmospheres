@@ -1,3 +1,9 @@
+# Copyright (C) 2026 The VAR3D authors
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-VAR3D-Commercial
+#
+# This file is part of VAR3D and is dual-licensed: you may use it under the terms of the GNU Affero General
+# Public License v3.0 (see LICENSE) or under a separate commercial licence (see LICENSE-COMMERCIAL.md).
+
 """
 VAR3D: next-scale prediction over the K = 10 token scales of the 3D FSQ tokeniser (stage 2).
 

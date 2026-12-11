@@ -1,3 +1,9 @@
+# Copyright (C) 2026 The VAR3D authors
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-VAR3D-Commercial
+#
+# This file is part of VAR3D and is dual-licensed: you may use it under the terms of the GNU Affero General
+# Public License v3.0 (see LICENSE) or under a separate commercial licence (see LICENSE-COMMERCIAL.md).
+
 """
 Stage 2: train VAR3D (var3d/var3d.py) on a pre-encoded token pool (scripts/encode_tokens.py).
   python scripts/train_var3d.py --tokens runs/tokenizer/pool.pt --out runs/var3d

@@ -1,3 +1,9 @@
+# Copyright (C) 2026 The VAR3D authors
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-VAR3D-Commercial
+#
+# This file is part of VAR3D and is dual-licensed: you may use it under the terms of the GNU Affero General
+# Public License v3.0 (see LICENSE) or under a separate commercial licence (see LICENSE-COMMERCIAL.md).
+
 """
 Sample volumes from a trained VAR3D snapshot (scripts/train_var3d.py) and save them as NIfTI.
   paper setting (top-k 600, top-p 0.95, autoguidance with the 10k-step snapshot, w = 2):

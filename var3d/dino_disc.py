@@ -1,3 +1,9 @@
+# Copyright (C) 2026 The VAR3D authors
+# SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-VAR3D-Commercial
+#
+# This file is part of VAR3D and is dual-licensed: you may use it under the terms of the GNU Affero General
+# Public License v3.0 (see LICENSE) or under a separate commercial licence (see LICENSE-COMMERCIAL.md).
+
 """
 Projected discriminator on frozen DINOv2-S features (StyleGAN-T / ADD style): intermediate patch tokens of several
 transformer blocks, each fed to a small trainable head (spectral-norm 1D convs over the token sequence) that outputs
