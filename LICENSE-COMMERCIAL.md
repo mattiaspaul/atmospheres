@@ -1,5 +1,7 @@
 # Commercial licence
 
+Copyright (C) 2026 Mattias Heinrich (University of Luebeck).
+
 VAR3D is **dual-licensed**:
 
 1. **GNU Affero General Public License v3.0** (AGPL-3.0-only), see [`LICENSE`](LICENSE).
@@ -9,10 +11,10 @@ VAR3D is **dual-licensed**:
 
 2. **Commercial licence.** If you want to use VAR3D in a proprietary product or service without the obligations
    of the AGPL (e.g. without releasing your own source code), a separate commercial licence is available from
-   the copyright holders. To ask about terms, please open an issue in this repository or contact the
-   corresponding author of the accompanying paper.
+   the copyright holder. To ask about terms, please contact Mattias Heinrich (University of Luebeck),
+   mattias.heinrich@uni-luebeck.de.
 
-Unless you have a separate written agreement with the copyright holders, your use of VAR3D is governed by the
+Unless you have a separate written agreement with the copyright holder, your use of VAR3D is governed by the
 AGPL-3.0.
 
 Contributions to this repository are accepted only if the contributor agrees that they may be distributed under

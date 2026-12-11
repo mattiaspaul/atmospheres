@@ -1,4 +1,4 @@
-# Copyright (C) 2026 The VAR3D authors
+# Copyright (C) 2026 Mattias Heinrich (University of Luebeck)
 # SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-VAR3D-Commercial
 #
 # This file is part of VAR3D and is dual-licensed: you may use it under the terms of the GNU Affero General
