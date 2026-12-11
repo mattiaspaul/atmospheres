@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+cache/
+runs/
+*.pt
+*.nii.gz

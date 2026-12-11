@@ -1,0 +1,10 @@
+# tested with Python 3.12, PyTorch 2.12 (CUDA 12.6); FlexAttention needs PyTorch >= 2.5
+torch>=2.5
+torchvision
+numpy
+scipy
+nibabel
+# tokeniser training only
+lpips             # 2.5D perceptual loss (VGG) and LPIPS validation metric
+transformers      # frozen DINOv2-S (facebook/dinov2-small) for the projected discriminator
+torch-fidelity    # Inception features for the rFID validation metric
